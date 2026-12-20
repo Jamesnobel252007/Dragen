@@ -1,102 +1,54 @@
-Google Docs Clone (Real-Time Collaborative Editor)
+# DRAGEN
 
-A full-stack real-time collaborative document editor inspired by Google Docs.
-Built to demonstrate live synchronization, scalable architecture, and modern web development practices.
+### AI-Powered Document Productivity Platform
 
-Live Demo
+DRAGEN is a document productivity application that brings document editing and AI-assisted document workflows into one workspace.
 
-(Add your deployed link here when ready)
-https://your-live-link.com
+The goal is to reduce unnecessary tool switching and make working with documents more efficient.
 
-📌 Features
-🔄 Real-time collaborative editing (multi-user sync)
-👤 User authentication system
-💾 Auto-save functionality
-📄 Create, rename, and delete documents
-🧠 Live document state synchronization
-⚡ WebSocket-powered communication for instant updates
-📱 Responsive UI for all devices
+## Key Features
 
-🛠 Tech Stack
-Frontend:
-React.js
-JavaScript (ES6+)
-TipTap / Rich Text Editor 
-CSS / Tailwind 
+- Document upload and import.
+- Document editing.
+- AI-powered document question answering.
+- Document summarisation.
+- AI-assisted content rewriting.
 
-Backend:
-Node.js
-Express.js
-WebSockets (Socket.io or native WS)
+## Technology Stack
 
-Database:
-MongoDB (or your DB)
+**Frontend:** React, Vite
 
-Other Tools:
+**Backend:** Django
 
-JWT Authentication
-REST APIs
-Git & GitHub
-🏗 Architecture Overview
+**Database:** PostgreSQL
 
-The system is built using a real-time client-server architecture:
+**AI Integration:** Google Gemini
 
-Each document is stored in a central database
-Users connect via WebSockets to a shared session
-Any edit is broadcast instantly to all connected users
-Backend ensures consistency and persistence via autosave
-⚙️ How It Works
-User logs in and creates/selects a document
-A WebSocket connection is established
-Edits are captured in real time
-Changes are broadcast to all connected users
-Backend periodically autosaves document state
-📂 Project Structure
-/client      → React frontend
-/server      → Node.js backend
-/models      → Database schemas
-/routes      → API endpoints
-/sockets     → WebSocket logic
-📈 Key Engineering Highlights
-Achieved real-time sync using WebSockets
-Designed scalable document-based architecture
-Reduced update latency for live collaboration
-Implemented persistent autosave system
-Built modular full-stack architecture
-🔐 Authentication
-Secure login system using JWT
-Protected document routes
-Session-based access control
-🎯 What This Project Demonstrates
-Full-stack development capability
-Real-time system design
-Backend + frontend integration
-WebSocket communication
-Scalable collaborative architecture
-🧠 Future Improvements
-Version history / undo-redo system
-Cursor tracking for users
-Role-based editing permissions
-Offline editing support
-AI-powered writing assistant
-📸 Screenshots
+**Deployment:** Vercel and Render
 
-(Add here once available)
+## Architecture Overview
 
-Editor UI
-Multi-user collaboration
-Dashboard view
-👨‍💻 Author
+The React frontend provides the document workspace and user interface. The Django backend handles application APIs and document-related processing. PostgreSQL stores application data, while Gemini powers AI-assisted workflows.
 
-Your Name
+## Getting Started
 
-GitHub: https://github.com/yourusername
-LinkedIn: https://linkedin.com/in/yourprofile
-⭐ Why This Project Matters
+```bash
+git clone YOUR_REPOSITORY_URL
+cd dragen
+npm install
+npm run dev
+```
 
-This project simulates a real-world collaborative SaaS product, focusing on:
+Backend setup and environment variables must be configured separately.
 
-Low-latency communication
-Shared state synchronization
-Scalable backend architecture
-Production-level full-stack engineering
+## Live Application
+
+https://dragen-wheat.vercel.app/
+
+## What I Learned
+
+Building DRAGEN helped me understand frontend-backend integration, API development, document processing, AI integration, database workflows, and deploying an application across multiple services.
+
+## Project Status
+
+Live application — ongoing bug fixes and responsive UI improvements.
